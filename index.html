@@ -1,13 +1,16 @@
-<html>
-    <head>
-         <title>NETRA</title>
-         <meta charset="UTF-8">
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-         <link rel="stylesheet" href="style.css">
-    </head>
+    <title>NETRA</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
 <body>
     <header class="topbar">
-
         <div class="brand">
             <div class="brand-logo">N</div>
             <div>
@@ -28,32 +31,34 @@
             <span>SYSTEM ONLINE</span>
             <strong id="clock">--:--:--</strong>
             <button id="dispatch-open">+ Dispatch Mission</button>
+            
         </div>
 
     </header>
-    <main class="page">
-        <section class="rstatus-grid">
-            <article class="rstatus-card">
-                <span>ROVER ONLINE</span>
-                <h2 id="online-count">6 / 6</h2>
-                <p>Active rover units</p>
+   <main>
+        <section class ="rstatus-grid">
+            <article class ="rstatus-card">
+            <samp> ROVER ONLINE</samp>
+            <h2 class ="Rover Online" >6/6</h2>
+            <p class ="paragrah">Active rover units</p>
             </article>
-            <article class="rstatus-card">
-                <span>AVERAGE BATTERY</span>
-                <h2 id="average-battery">80%</h2>
-                <p>Fleet battery level</p>
+             <article class ="rstatus-card">
+            <samp> AVERAGE BATTERY</samp>
+            <h2 class ="Average-battery" >90%</h2>
+            <p>FIRST BATTERY LEVEL</p>
             </article>
-            <article class="rstatus-card">
-                <span>OPEN ALERTS</span>
-                <h2 id="alert-count">0</h2>
-                <p>Requires attention</p>
+             <article class ="rstatus-card">
+            <samp> OPEN ALETERS</samp>
+            <h2 class =" ALETERS" >0</h2>
+            <p>REQUIRED ATTENCTION</p>
             </article>
-            <article class="rstatus-card">
-                <span>DISTANCE TODAY</span>
-                <h2 id="distance">14.3 km</h2>
-                <p>Total simulated distance</p>
-            </article>
-            <!--Monitoring Dashboard-->
+             <article class ="rstatus-card">
+            <samp>DISTANCE TODAY</samp>
+            <h2 class ="Distance-today" >18.3 km</h2>
+            <p>TOTAL SIMULATED DISTANCE</p>
+            </article> 
+        </section>
+       <!--Monitoring Dashboard-->
         <section id="dashboard" class="section-heading">
             <div>
                 <h2>Fleet Overview</h2>
@@ -107,7 +112,7 @@
                         </tr>
                         <tr>
                             <td>R-03</td>
-                            <td>R& amp;D Block</td>
+                            <td>R&amp;D Block</td>
                             <td>Online</td>
                             <td>65%</td>
                             <td>38°C</td>
@@ -148,15 +153,37 @@
                 Sample rover data for layout demonstration
             </p>
         </section>
+
+        <!-- ROVER IMAGE AND VIDEO -->
+
+<section id="media">
+
+    <div class="media-container">
+
+        <div class="media-box">
+            <h2>Rover Image</h2>
+
+            <img src="rover_model.webp"
+                 alt="NETRA Rover">
+        </div>
+
+        <div class="media-box">
+            <h2>Rover Video</h2>
+
+            <video controls poster="rover_model.webp">
+                <source src="rover_demo.mp4"
+                        type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+
+</section>
+
+        <!-- OTHER DASHBOARD SECTIONS CAN BE ADDED HERE -->
+
     </main>
-    <h1>NETRA Robot Monitoring System</h1>
-    <h2>Rover Image</h2>
-    <img src="rover_model.webp" alt="NETRA Campus Rover" width="500">
-    <h2>Rover Video</h2>
-    <video width="500" controls poster="rover_model.webp">
-        <source src="rover_demo.mp4" type="video/mp4">
-        Your browser does not support video.
-    </video>
+    
     <script src="script.js"></script>
 </body>
 </html>
